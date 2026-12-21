@@ -16,8 +16,9 @@ perimetre: inclus
 perimetre_motif: Ministère du Gouvernement, classé « Administration centrale (ou Ministère) » par l'annuaire de l'administration et unité légale active dans Sirene (nature juridique 7113, Ministère).
 rattachement:
 sources:
-  - nom_officiel, siege, site_officiel, texte_fondateur, perimetre: https://lannuaire.service-public.gouv.fr/gouvernement/3ed2f725-e077-4973-a531-498e13fc7861
+  - nom_officiel, siege, site_officiel, texte_fondateur, perimetre, statut_juridique: https://lannuaire.service-public.gouv.fr/gouvernement/3ed2f725-e077-4973-a531-498e13fc7861
   - statut_juridique, perimetre: https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%223ed2f725-e077-4973-a531-498e13fc7861%22&limit=1
+  - siren, categorie_juridique, statut_juridique: https://annuaire-entreprises.data.gouv.fr/entreprise/110043015
   - siren, categorie_juridique, statut_juridique: https://recherche-entreprises.api.gouv.fr/search?q=110043015
 ---
 
