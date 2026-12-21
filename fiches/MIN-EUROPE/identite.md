@@ -18,6 +18,7 @@ rattachement:
 sources:
   - nom_officiel, siege, site_officiel, texte_fondateur, perimetre: https://lannuaire.service-public.gouv.fr/gouvernement/ac1a7fdb-50f4-4599-b306-ec06b7250965
   - texte_fondateur: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052457024
+  - siren, categorie_juridique, statut_juridique: https://annuaire-entreprises.data.gouv.fr/entreprise/110006012
   - siren, categorie_juridique, statut_juridique: https://recherche-entreprises.api.gouv.fr/search?q=110006012
   - annee_creation: https://www.diplomatie.gouv.fr/fr/le-ministere/lieux-emblematiques
 ---
