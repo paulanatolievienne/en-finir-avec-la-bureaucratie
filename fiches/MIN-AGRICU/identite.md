@@ -16,8 +16,9 @@ perimetre: inclus
 perimetre_motif: Ministère du Gouvernement, classé « Administration centrale (ou Ministère) » par l'annuaire de l'administration (fiche modifiée le 3 décembre 2026) et unité légale active dans Sirene (nature juridique 7113, Ministère).
 rattachement:
 sources:
-  - nom_officiel, siege, site_officiel, texte_fondateur, perimetre: https://lannuaire.service-public.gouv.fr/gouvernement/45e488a2-c977-487f-b62f-19b4d6504d9c
+  - nom_officiel, siege, site_officiel, texte_fondateur, perimetre, statut_juridique: https://lannuaire.service-public.gouv.fr/gouvernement/45e488a2-c977-487f-b62f-19b4d6504d9c
   - statut_juridique, perimetre: https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%2245e488a2-c977-487f-b62f-19b4d6504d9c%22&limit=1
+  - siren, categorie_juridique, statut_juridique: https://annuaire-entreprises.data.gouv.fr/entreprise/110070018
   - siren, categorie_juridique, statut_juridique: https://recherche-entreprises.api.gouv.fr/search?q=110070018
   - annee_creation: https://agriculture.gouv.fr/journees-europeennes-du-patrimoine-2014-pres-de-13-400-visiteurs-au-ministere
 ---
