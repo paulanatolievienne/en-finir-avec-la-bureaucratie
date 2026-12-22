@@ -14,7 +14,7 @@ texte_fondateur: Code de la recherche, art. R. 333-1 (issu du décret n° 2023-1
 texte_fondateur_url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048770894
 annee_creation: 1984
 siege: Plouzané
-site_officiel: https://www.ifremer.fr
+site_officiel: https://www.ifremer.fr/fr
 perimetre: inclus
 perimetre_motif: Opérateur de l'État rattaché au programme 172, listé dans le jaune « Opérateurs de l'État » du PLF 2027.
 rattachement:
@@ -36,5 +36,5 @@ sources:
 - tutelle : l'annuaire de l'administration indique une tutelle conjointe du ministre chargé de la recherche et du ministre chargé des pêches maritimes, et cite encore comme texte de référence le décret n° 84-428, abrogé. La fiche retient les trois tutelles de l'article R. 333-1 du code de la recherche, en vigueur.
 - categorie_juridique : l'avis de situation Sirene du siège (SIRET 33071536800032), page 1, donne « 4140 - Établissement public local à caractère industriel ou commercial ». La fiche reprend ce code tel quel ; le libellé « local » diffère du statut d'établissement public national sous tutelle ministérielle fixé par le code de la recherche.
 - siren, siege : la page https://annuaire-entreprises.data.gouv.fr/entreprise/330715368 est formée avec le SIREN lu dans l'API (AGENT.md, règle 4) ; elle a renvoyé à l'agent une page de protection anti-robot, non contournée. Le SIREN, le sigle et le siège (Plouzané, 1625 route de Sainte-Anne) se lisent sur l'avis de situation Sirene et dans l'API.
-- site_officiel : l'annuaire de l'administration donne « http://www.ifremer.fr », qui redirige vers https://www.ifremer.fr/fr.
+- site_officiel : l'annuaire de l'administration donne « http://www.ifremer.fr », qui redirige vers https://www.ifremer.fr/fr, adresse retenue ici (page d'accueil du site, d'où part la page « L'Ifremer en bref » citée en source).
 - perimetre : dans le jeu de données « PLF 2027 - Opérateurs - Emplois des opérateurs », la ligne « IFREMER - Institut français de recherche pour l'exploitation de la mer » relève du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » (rechercher « IFREMER » dans l'onglet Tableau).
