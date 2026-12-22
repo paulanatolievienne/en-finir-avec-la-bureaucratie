@@ -6,8 +6,7 @@ sigle:
 siren: aucun
 categorie_juridique: aucun
 statut_juridique: Catégorie d'opérateurs regroupant des établissements publics à caractère scientifique, culturel et professionnel (EPSCP)
-tutelle:
-  - Ministre chargé de l'enseignement supérieur
+tutelle: aucun
 texte_fondateur: Code de l'éducation, art. L. 711-1, L. 711-2, L. 711-4 et L. 711-7 (établissements publics à caractère scientifique, culturel et professionnel)
 texte_fondateur_url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747933
 annee_creation:
@@ -17,12 +16,11 @@ perimetre: categorie
 perimetre_motif: La ligne « Universités et assimilés » du jaune « Opérateurs de l'État » du PLF 2027 regroupe 71 opérateurs distincts, tous EPSCP, rattachés au programme 150 « Formations supérieures et recherche universitaire ».
 rattachement:
 sources:
-  - nom_officiel, statut_juridique, tutelle, perimetre: https://data.economie.gouv.fr/explore/dataset/plf-2027-liste-d-operateurs-par-programme-et-ministere/
+  - nom_officiel, statut_juridique, perimetre: https://data.economie.gouv.fr/explore/dataset/plf-2027-liste-d-operateurs-par-programme-et-ministere/
   - nom_officiel, perimetre: https://data.economie.gouv.fr/explore/dataset/plf-2027-operateurs-emplois-des-operateurs/
   - statut_juridique: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042813221
   - texte_fondateur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747933
   - texte_fondateur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034116083
-  - tutelle: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006525333
 ---
 
 ## Notes
@@ -33,7 +31,7 @@ sources:
 - **statut_juridique** : les 71 opérateurs ont le statut « EPSCP » dans la liste du PLF 2027. Selon l'art. L. 711-1 du code de l'éducation, les EPSCP sont « des établissements nationaux d'enseignement supérieur et de recherche jouissant de la personnalité morale et de l'autonomie pédagogique et scientifique, administrative et financière ». Plusieurs libellés du PLF portent la mention « établissement expérimental » ou « établissement public expérimental » (CY Cergy Paris Université, Université Côte d'Azur, Université Paris Cité, Université Gustave Eiffel, Université PSL, Université Paris-Saclay, Université polytechnique Hauts-de-France) : je n'ai pas lu le texte qui régit ces établissements expérimentaux et ne le cite donc pas.
 - **texte_fondateur** : la catégorie n'a pas d'acte de création. Le texte retenu est celui qui fixe le cadre commun des EPSCP. Art. L. 711-2 : les EPSCP sont « 1° Les universités auxquelles sont assimilés les instituts nationaux polytechniques ; 2° Les écoles et instituts extérieurs aux universités ; 3° Les écoles normales supérieures, les écoles françaises à l'étranger et les grands établissements ; 4° Les communautés d'universités et établissements. La liste et la classification des établissements publics à caractère scientifique, culturel et professionnel sont établies par décret. » Art. L. 711-4 : les EPSCP « sont créés par décret après avis du Conseil national de l'enseignement supérieur et de la recherche ». Chaque établissement a donc son propre décret, à reprendre dans sa fiche.
 - Textes lus dans les données ouvertes de la DILA : archive `Freemium_legi_global_20261108-140000.tar.gz` (https://echanges.dila.gouv.fr/OPENDATA/LEGI/), texte LEGITEXT000006071191, intitulé « Code de l'éducation ». Articles en vigueur utilisés : L. 711-1 (LEGIARTI000042813221, version du 27/12/2020), L. 711-2 (LEGIARTI000027747933, version du 24/07/2013), L. 711-4 (LEGIARTI000034116083, version du 02/03/2017), L. 711-7 (LEGIARTI000006525333, version du 11/08/2007). Légifrance refuse l'accès automatique (403) : les liens Légifrance sont formés avec ces identifiants.
-- **tutelle** : le code de l'éducation n'emploie pas le mot « tutelle » pour les EPSCP. Il désigne le « ministre chargé de l'enseignement supérieur », à qui les statuts des établissements sont transmis (art. L. 711-7). Il prévoit aussi que tout EPSCP conclut avec l'État un contrat pluriannuel (art. L. 711-1). Le contrôle de légalité est exercé par le recteur de région académique, chancelier des universités (art. L. 711-8, LEGIARTI000038902708, et L. 719-7, LEGIARTI000038902741, même archive). La liste du PLF 2027 rattache les 71 opérateurs au ministère « Enseignement supérieur, recherche et espace ».
+- **tutelle : aucun.** La catégorie « Universités et assimilés » est un regroupement budgétaire, sans personnalité morale : elle n'est placée sous la tutelle de personne. La liste du PLF 2027 indique seulement un rattachement budgétaire et ministériel de ses 71 opérateurs : programme 150, ministère « Enseignement supérieur, recherche et espace ». La tutelle de chaque établissement, telle que la fixe son texte, sera renseignée dans sa propre fiche. Pour mémoire, les articles du code de l'éducation lus pour cette fiche (L. 711-1, L. 711-2, L. 711-4, L. 711-7) n'emploient pas le mot « tutelle ». L'art. L. 711-7 prévoit que les statuts des établissements sont transmis au « ministre chargé de l'enseignement supérieur », sans lui attribuer de tutelle. L'art. L. 711-1 prévoit que tout EPSCP conclut avec l'État un contrat pluriannuel. Le contrôle de légalité est exercé par le recteur de région académique, chancelier des universités (art. L. 711-8, LEGIARTI000038902708, et L. 719-7, LEGIARTI000038902741, même archive DILA).
 - **annee_creation** : laissée vide. Une catégorie budgétaire n'a pas d'année de création, et chaque établissement a la sienne. Les dates de création données par Sirene sont des dates d'immatriculation : je ne les reprends pas.
 - **siege** : laissé vide. Chaque établissement a son siège (commune du siège Sirene indiquée dans le tableau).
 - **site_officiel : aucun.** La catégorie n'a pas de site propre ; chaque établissement a le sien.
