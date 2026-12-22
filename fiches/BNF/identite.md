@@ -12,7 +12,7 @@ texte_fondateur: Code du patrimoine, art. R. 341-1 (partie réglementaire, livre
 texte_fondateur_url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041688393
 annee_creation: 1994
 siege: Paris
-site_officiel: https://www.bnf.fr
+site_officiel: https://www.bnf.fr/fr
 perimetre: inclus
 perimetre_motif: Opérateur de l'État rattaché au programme 334 « Livre et industries culturelles », listé dans les données « Opérateurs » du PLF 2027.
 rattachement:
