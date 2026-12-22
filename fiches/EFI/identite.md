@@ -6,8 +6,7 @@ sigle:
 siren: aucun
 categorie_juridique: aucun
 statut_juridique: Catégorie d'opérateurs regroupant 31 établissements publics à caractère scientifique, culturel et professionnel (EPSCP), un établissement public administratif (EPA) et une association
-tutelle:
-  - Ministre chargé de l'enseignement supérieur
+tutelle: aucun
 texte_fondateur: Code de l'éducation, art. L. 711-2 et L. 715-1 (types d'EPSCP, écoles et instituts extérieurs aux universités) et art. D. 711-1, D. 711-2 et D. 711-3 (classification des EPSCP)
 texte_fondateur_url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747933
 annee_creation:
@@ -17,7 +16,7 @@ perimetre: categorie
 perimetre_motif: La ligne « Ecoles et formations d'ingénieurs » du jaune « Opérateurs de l'État » du PLF 2027 regroupe 33 opérateurs distincts (31 EPSCP, 1 EPA, 1 association), tous rattachés au programme 150 « Formations supérieures et recherche universitaire ».
 rattachement:
 sources:
-  - nom_officiel, statut_juridique, tutelle, perimetre: https://data.economie.gouv.fr/explore/assets/plf-2027-liste-d-operateurs-par-programme-et-ministere/view/?refine=nom_categorie%3AEcoles+et+formations+d%27ing%C3%A9nieurs
+  - nom_officiel, statut_juridique, perimetre: https://data.economie.gouv.fr/explore/assets/plf-2027-liste-d-operateurs-par-programme-et-ministere/view/?refine=nom_categorie%3AEcoles+et+formations+d%27ing%C3%A9nieurs
   - nom_officiel, perimetre: https://data.economie.gouv.fr/explore/assets/plf-2027-operateurs-emplois-des-operateurs/view/?refine=categorie_d_operateur%3AEcoles+et+formations+d%27ing%C3%A9nieurs
   - nom_officiel, statut_juridique, perimetre: https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/plf-2027-liste-d-operateurs-par-programme-et-ministere/records?refine=nom_categorie:Ecoles%20et%20formations%20d%27ing%C3%A9nieurs&limit=100
   - texte_fondateur, statut_juridique: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747933
@@ -25,8 +24,6 @@ sources:
   - texte_fondateur, statut_juridique: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054870622
   - texte_fondateur, statut_juridique: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052219585
   - texte_fondateur, statut_juridique: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051247194
-  - tutelle: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006525333
-  - tutelle: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052219591
 ---
 
 ## Notes
@@ -42,7 +39,7 @@ sources:
 - **Écarts entre le PLF et Sirene** : l'ENSIIE (130002140) et l'École nationale supérieure de chimie de Rennes (193500774) ont la nature juridique 7384 dans Sirene ; les 30 autres EPSCP de la liste ont la nature 7383 (« établissement public national à caractère scientifique, culturel et professionnel »). L'École nationale supérieure de chimie de Rennes est pourtant classée EPSCP par le PLF 2027 et citée à l'art. D. 711-2 (20°) ; l'art. D. 715-10 (LEGIARTI000054870605) cite pour elle le « décret n° 2026-878 du 17 septembre 2026 relatif à l'Ecole nationale supérieure de chimie de Rennes ». L'Institut d'optique (784616989) a la nature juridique 9230 dans Sirene (nom Sirene : « INSTITUT D OPTIQUE »).
 - **texte_fondateur** : la catégorie n'a pas d'acte de création. Les textes retenus sont ceux qui fixent le cadre commun : L. 711-2 (types d'EPSCP), L. 715-1 (organisation des « instituts et écoles », « dans des conditions fixées par décret en Conseil d'Etat ») et la classification des art. D. 711-1 à D. 711-3. Les décrets propres à une partie des établissements sont cités aux art. D. 715-1, D. 715-10 et D. 717-1 ; ils sont à reprendre dans la fiche de chaque établissement.
 - Textes lus dans les données ouvertes de la DILA : archive `Freemium_legi_global_20261108-140000.tar.gz` (https://echanges.dila.gouv.fr/OPENDATA/LEGI/), texte LEGITEXT000006071191, intitulé « Code de l'éducation ». Articles en vigueur utilisés : L. 711-2 (LEGIARTI000027747933, version du 24/07/2013), L. 711-7 (LEGIARTI000006525333, version du 11/08/2007), L. 715-1 (LEGIARTI000027748055, version du 24/07/2013), D. 711-1 (LEGIARTI000051247194, version du 01/03/2025), D. 711-2 (LEGIARTI000054870622, version du 20/09/2026), D. 711-3 (LEGIARTI000052219585, version du 10/09/2025), D. 715-10 (LEGIARTI000054870605, version du 20/09/2026), D. 717-1 (LEGIARTI000052219591, version du 10/09/2025). J'ai aussi parcouru les archives quotidiennes LEGI du 08/11/2026 au 21/12/2026 (`LEGI_20261108-210452` à `LEGI_20261221-220843`) : aucune n'y crée de nouvelle version de ces articles. Légifrance refuse l'accès automatique (403) : les liens Légifrance sont formés avec ces identifiants.
-- **tutelle** : le code de l'éducation désigne le « ministre chargé de l'enseignement supérieur », à qui les statuts des EPSCP sont transmis (art. L. 711-7). L'art. D. 717-1 vise les « grands établissements placés sous la tutelle du ministre chargé de l'enseignement supérieur », dont l'École nationale supérieure d'arts et métiers, l'Institut polytechnique de Grenoble et l'Institut polytechnique de Bordeaux. La liste du PLF 2027 rattache les 33 opérateurs au ministère « Enseignement supérieur, recherche et espace ». Pour l'ENSIIE (EPA) et l'Institut d'optique (association), je n'ai pas lu de texte qui fixe une tutelle : seul ce rattachement budgétaire du PLF est établi.
+- **tutelle : aucun.** La catégorie est un regroupement budgétaire sans personnalité morale : elle n'a pas de tutelle propre. Chaque établissement a la sienne, à établir dans sa fiche. Ce qui se lit dans les sources : la liste du PLF 2027 rattache les 33 opérateurs, pour le budget, au ministère « Enseignement supérieur, recherche et espace » (programme 150) ; l'art. L. 711-7 du code de l'éducation prévoit que les statuts des EPSCP « sont transmis au ministre chargé de l'enseignement supérieur », ce qui ne concerne ni l'ENSIIE (EPA) ni l'Institut d'optique (association) ; l'art. D. 717-1 vise les « grands établissements placés sous la tutelle du ministre chargé de l'enseignement supérieur », dont seulement trois établissements de la liste (École nationale supérieure d'arts et métiers, Institut polytechnique de Grenoble, Institut polytechnique de Bordeaux). Pour l'ENSIIE et l'Institut d'optique, je n'ai lu aucun texte qui fixe une tutelle.
 - **annee_creation** : laissée vide. Une catégorie budgétaire n'a pas d'année de création, et chaque établissement a la sienne. Les dates de création données par Sirene sont des dates d'immatriculation : je ne les reprends pas.
 - **siege** : laissé vide. Chaque établissement a son siège (commune du siège Sirene dans le tableau).
 - **site_officiel : aucun.** La catégorie n'a pas de site propre ; chaque établissement a le sien.
