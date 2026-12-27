@@ -19,7 +19,7 @@ Les missions de l'Établissement public d'insertion de la défense sont fixées 
 
 | Mission | Contenu | Article qui la fixe | Source |
 |---|---|---|---|
-| EPIDE-M1 | Assurer l'insertion sociale et professionnelle des jeunes sans diplômes ou sans titres professionnels ou en voie de marginalisation sociale | Code de la défense, art. L. 3414-1, al. 1 | source 1 |
+| EPIDE-M1 | Assurer l'insertion sociale et professionnelle des jeunes sans diplômes ou sans titres professionnels ou en voie de marginalisation sociale | Code de la défense, art. L. 3414-1, al. 2 | source 1 |
 | EPIDE-M2 | Organiser des formations dispensées dans des institutions et par un encadrement s'inspirant du modèle militaire | Code de la défense, art. L. 3414-1, 1° | source 1 |
 | EPIDE-M3 | Accueillir et héberger des jeunes dans le cadre de ces formations | Code de la défense, art. L. 3414-1, 2° | source 1 |
 | EPIDE-M4 | Mission facultative : pouvoir développer des actions de coopération nationale ou internationale avec des collectivités publiques, des entreprises, des organismes publics ou privés de formation ou intéressés à ce type d'action, notamment par voie de convention ou de prise de participation | Code de la défense, art. L. 3414-1, 3° | source 1 |
