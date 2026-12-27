@@ -17,14 +17,14 @@ Les missions de l'École navale, grand établissement placé sous la tutelle du 
 
 | Mission | Contenu | Article qui la fixe | Source |
 |---|---|---|---|
-| ECOLENAV-M1 | Dispenser un enseignement supérieur formant des officiers de marine, conduisant au titre d'ingénieur ou à un diplôme de master, et former des étudiants en cycles de master ou de diplômes propres | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M2 | Assurer les cycles de formation de l'École militaire de la flotte et d'autres formations d'officiers de la marine nationale | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M3 | Dispenser des formations aux métiers du marin au profit du personnel militaire de la marine nationale | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M4 | Dispenser des formations au personnel civil et militaire des administrations de l'État intervenant dans le domaine maritime | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M5 | Mission facultative : pouvoir assurer des formations dans les domaines scientifique, militaire et maritime au profit d'autres organismes publics ou d'organismes privés | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M6 | Conduire, dans son domaine de compétence, des travaux de recherche scientifique et de développement technologique, et participer à ce titre à des formations doctorales | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M7 | Mission facultative : pouvoir être habilitée à délivrer des diplômes nationaux de niveau égal ou supérieur au master | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
-| ECOLENAV-M8 | Promouvoir et soutenir l'innovation, notamment dans le domaine maritime | Code de la défense, art. R. 3411-89, al. 1 | source 1 |
+| ECOLENAV-M1 | Dispenser un enseignement supérieur formant des officiers de marine, conduisant au titre d'ingénieur ou à un diplôme de master, et former des étudiants en cycles de master ou de diplômes propres | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M2 | Assurer les cycles de formation de l'École militaire de la flotte et d'autres formations d'officiers de la marine nationale | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M3 | Dispenser des formations aux métiers du marin au profit du personnel militaire de la marine nationale | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M4 | Dispenser des formations au personnel civil et militaire des administrations de l'État intervenant dans le domaine maritime | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M5 | Mission facultative : pouvoir assurer des formations dans les domaines scientifique, militaire et maritime au profit d'autres organismes publics ou d'organismes privés | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M6 | Conduire, dans son domaine de compétence, des travaux de recherche scientifique et de développement technologique, et participer à ce titre à des formations doctorales | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M7 | Mission facultative : pouvoir être habilitée à délivrer des diplômes nationaux de niveau égal ou supérieur au master | Code de la défense, art. R. 3411-89 | source 1 |
+| ECOLENAV-M8 | Promouvoir et soutenir l'innovation, notamment dans le domaine maritime | Code de la défense, art. R. 3411-89 | source 1 |
 
 ## Points à vérifier
 
