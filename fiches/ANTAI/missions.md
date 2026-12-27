@@ -29,7 +29,7 @@ Les missions de l'Agence nationale de traitement automatisé des infractions son
 | ANTAI-M10 | Préparer et envoyer les avis d'amendes forfaitaires délictuelles établis par voie électronique ou dans le cadre du traitement automatisé des infractions, trier le courrier y afférent et informer les destinataires de ces avis | Décret n° 2011-348 du 29 mars 2011, art. 2, 5° bis | source 1 |
 | ANTAI-M11 | Organiser et gérer le traitement automatisé des infractions qui lui est confié en qualité de prestataire | Décret n° 2011-348 du 29 mars 2011, art. 2, 6° | source 1 |
 | ANTAI-M12 | Émettre le titre exécutoire prévu à l'article L. 2333-87 du code général des collectivités territoriales (forfaits de post-stationnement) | Décret n° 2011-348 du 29 mars 2011, art. 2, 7° | source 1 |
-| ANTAI-M13 | Mission facultative : pouvoir se voir confier par l'État le déploiement et la maintenance des appareils de contrôle automatique et des outils de verbalisation | Décret n° 2011-348 du 29 mars 2011, art. 2, al. 6 | source 1 |
+| ANTAI-M13 | Mission facultative : pouvoir se voir confier par l'État le déploiement et la maintenance des appareils de contrôle automatique et des outils de verbalisation | Décret n° 2011-348 du 29 mars 2011, art. 2, alinéa qui suit le 7° | source 1 |
 
 ## Points à vérifier
 
