@@ -9,11 +9,12 @@ sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039395254
   - https://lannuaire.service-public.gouv.fr/gouvernement/da837b24-afa7-46ab-b56a-427dd4bcc159
   - https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%22da837b24-afa7-46ab-b56a-427dd4bcc159%22
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039395256
 ---
 
 ## Synthèse
 
-Les missions de l'Agence nationale de la cohésion des territoires, établissement public de l'État qui agit sur tout le territoire national (code général des collectivités territoriales, art. L. 1231-1), sont fixées par l'article L. 1231-2 du même code. L'agence conseille et soutient les collectivités et leurs groupements dans leurs projets, leur facilite l'accès à l'ingénierie, leur apporte un concours humain et financier, assure une veille sur les impacts territoriaux des décisions publiques et coordonne l'utilisation des fonds européens structurels et d'investissement. Elle met en œuvre la politique de l'État en matière d'aménagement durable et de cohésion des territoires par des programmes nationaux et des contrats de cohésion territoriale, veille aux territoires de montagne, restructure des espaces commerciaux et artisanaux dans certaines zones, et accompagne les projets numériques, dont la couverture en très haut débit. Les articles R. 1231-2 et R. 1231-3 ajoutent un concours aux collectivités d'outre-mer et aux préfets.
+Les missions de l'Agence nationale de la cohésion des territoires, établissement public de l'État qui agit sur tout le territoire national (code général des collectivités territoriales, art. L. 1231-1), sont fixées par l'article L. 1231-2 du même code. L'agence conseille et soutient les collectivités et leurs groupements dans leurs projets, leur facilite l'accès à l'ingénierie, leur apporte un concours humain et financier, assure une veille sur les impacts territoriaux des décisions publiques et coordonne l'utilisation des fonds européens structurels et d'investissement. Elle met en œuvre la politique de l'État en matière d'aménagement durable et de cohésion des territoires par des programmes nationaux et des contrats de cohésion territoriale, veille aux territoires de montagne, restructure des espaces commerciaux et artisanaux dans certaines zones, et accompagne les projets numériques, dont la couverture en très haut débit. Les articles R. 1231-2 et R. 1231-3 ajoutent un concours aux collectivités d'outre-mer et aux préfets. L'article R. 1231-4 précise sa mission de veille et d'alerte par des travaux d'observation et de prospective.
 
 ## Détail
 
@@ -36,6 +37,9 @@ Les missions de l'Agence nationale de la cohésion des territoires, établisseme
 | ANCT-M15 | Favoriser l'accès de toute la population aux outils numériques et le développement des usages et services numériques dans les territoires | Code général des collectivités territoriales, art. L. 1231-2, V, 2° | source 1 |
 | ANCT-M16 | Mission facultative : pouvoir, à leur demande et par convention, apporter son concours aux collectivités d'outre-mer régies par l'article 74 de la Constitution et à la Nouvelle-Calédonie | Code général des collectivités territoriales, art. R. 1231-2 | source 3 |
 | ANCT-M17 | Apporter son concours aux préfets de région et de département dans les actions relatives à l'impact territorial des projets de transformation des services publics | Code général des collectivités territoriales, art. R. 1231-3 | source 4 |
+| ANCT-M18 | Au titre de sa mission de veille et d'alerte, mettre en œuvre des travaux d'observation de la politique de la ville et de la politique d'aménagement du territoire | Code général des collectivités territoriales, art. R. 1231-4, 1° | source 7 |
+| ANCT-M19 | Au titre de sa mission de veille et d'alerte, mettre en œuvre des travaux de réflexions prospectives et stratégiques en direction des territoires, notamment en matière de transition numérique, écologique, démographique, de mutations économiques et de coopération transfrontalière | Code général des collectivités territoriales, art. R. 1231-4, 2° | source 7 |
+| ANCT-M20 | Contribuer à la mise en place de dispositifs d'innovation et d'expérimentation de politiques publiques | Code général des collectivités territoriales, art. R. 1231-4 | source 7 |
 
 ## Points à vérifier
 
@@ -44,3 +48,4 @@ Les missions de l'Agence nationale de la cohésion des territoires, établisseme
 - **Ligne M12** : le IV de l'article L. 1231-2 énumère les zones concernées (zones de l'article 42 de la loi n° 95-115, zones du code général des impôts, quartiers anciens dégradés, opérations de revitalisation de territoire) et les actes que l'agence peut accomplir (préemption de fonds commerciaux, expropriation, cession, location-gérance, exploitation, transactions) ; ces actes ne sont pas repris en lignes séparées.
 - **Page de l'annuaire** (sources 5 et 6) : elle rappelle que l'agence est née au 1er janvier 2020 de la fusion du Commissariat général à l'égalité des territoires, de l'Epareca et de l'Agence du numérique.
 - **Non repris** : le rapport d'activité annuel au Gouvernement et au Parlement (art. L. 1231-2, VI), qui est une obligation de compte rendu ; l'organisation (art. L. 1232-1 et suivants).
+- **Lignes M18 à M20** : l'article R. 1231-4 (LEGIARTI000039395256, en vigueur depuis le 20 novembre 2019 dans l'archive) précise la mission de veille et d'alerte de la ligne M7.
