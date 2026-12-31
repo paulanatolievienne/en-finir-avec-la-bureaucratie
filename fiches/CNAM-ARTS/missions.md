@@ -35,6 +35,7 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006282687
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006800943
   - https://www.patstec.fr/mission/la-mission-nationale
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021295732
 ---
 
 ## Synthèse
@@ -53,7 +54,7 @@ Le Conservatoire national des arts et métiers (Cnam) est un établissement publ
 | CNAM-ARTS-M6 | Assurer la conservation et l'enrichissement des collections dont il a la charge et contribuer à l'histoire des sciences et des techniques | Décret n° 88-413 du 22 avril 1988, art. 2, 5° | source 1 |
 | CNAM-ARTS-M7 | Exercer, le cas échéant, des activités de conseil-ingénierie et d'expertise, et participer à des actions de coopération internationale | Décret n° 88-413 du 22 avril 1988, art. 2, 6° | source 1 |
 | CNAM-ARTS-M8 | Délivrer des diplômes propres à l'établissement ainsi que les diplômes nationaux et les titres, notamment le titre d'ingénieur, pour lesquels il a été habilité | Décret n° 88-413 du 22 avril 1988, art. 4 | source 2 |
-| CNAM-ARTS-M9 | Assurer la tutelle pédagogique, l'assistance technique, la coordination et le contrôle de l'activité des centres associés (centres régionaux, d'outre-mer, de Nouvelle-Calédonie et à l'étranger) | Décret n° 88-413 du 22 avril 1988, art. 26 | source 3 |
+| CNAM-ARTS-M9 | Assurer la tutelle pédagogique, l'assistance technique, la coordination et le contrôle de l'activité des centres associés (centres régionaux, d'outre-mer, de Nouvelle-Calédonie et à l'étranger) | Décret n° 88-413 du 22 avril 1988, art. 26 (contrôle) et art. 6 (liste des centres) | sources 3 et 33 |
 | CNAM-ARTS-M10 | Par le musée des arts et métiers : conserver et accroître le patrimoine national illustrant le progrès des sciences et des techniques | Décret n° 88-413 du 22 avril 1988, art. 7, 3e alinéa | source 4 |
 | CNAM-ARTS-M11 | Par le même musée : apporter son concours à la création de musées scientifiques et techniques ainsi qu'à l'activité des musées existants | Décret n° 88-413 du 22 avril 1988, art. 7, 3e alinéa | source 4 |
 | CNAM-ARTS-M12 | Exercer les activités de l'ancien Centre d'études de l'emploi, transférées au conservatoire le 1er octobre 2016 | Décret n° 2016-1279 du 29 septembre 2016, art. 2 | source 5 |
