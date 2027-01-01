@@ -1,0 +1,86 @@
+---
+entite: UT-COMPIEGNE
+bloc: missions
+annee_des_donnees: 2026
+sources:
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037841819
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037841823
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050696372
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042207907
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042207905
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044251607
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032632128
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747739
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052026398
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747743
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747749
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038902229
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747771
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747777
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747782
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006524420
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006524421
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042813221
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044605380
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053152525
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046774857
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027747939
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029233451
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571497
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052026417
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052026413
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052020970
+---
+
+## Synthèse
+
+L'université de technologie de Compiègne est un établissement public à caractère scientifique, culturel et professionnel, avec le statut d'école extérieure aux universités. Le code de l'éducation lui donne, comme aux autres universités de technologie, la mission de former des ingénieurs et des cadres, de délivrer un titre d'ingénieur diplômé et de concourir au service public de l'enseignement supérieur : recherche, insertion professionnelle, diffusion de la culture, transfert de technologie, coopération internationale (art. R. 715-9-2). Elle est associée à Sorbonne Université, et l'École supérieure de chimie organique et minérale lui est associée ; avec chacune, elle met en commun des compétences. Les autres lignes reprennent les missions communes aux établissements de ce statut.
+
+## Détail
+
+| Mission | Contenu | Article qui la fixe | Source |
+|---|---|---|---|
+| UT-COMPIEGNE-M1 | Assurer la formation initiale et continue d'ingénieurs et de cadres dans les domaines scientifiques et technologiques et dans ceux des sciences humaines et sociales | Code de l'éducation, art. R. 715-9-2 | source 2 |
+| UT-COMPIEGNE-M2 | Concourir aux missions du service public de l'enseignement supérieur, notamment en matière d'insertion professionnelle, de recherche, de diffusion de la culture, de transfert de technologie et d'innovation, et de coopération internationale | Code de l'éducation, art. R. 715-9-2 | source 2 |
+| UT-COMPIEGNE-M3 | Délivrer un titre d'ingénieur diplômé | Code de l'éducation, art. R. 715-9-2 | source 2 |
+| UT-COMPIEGNE-M4 | Mission facultative : pouvoir être accréditée pour délivrer des diplômes nationaux | Code de l'éducation, art. R. 715-9-2 | source 2 |
+| UT-COMPIEGNE-M5 | Dispenser des formations sanctionnées par des diplômes propres | Code de l'éducation, art. R. 715-9-2 | source 2 |
+| UT-COMPIEGNE-M6 | Mettre en commun avec Sorbonne Université et ses autres établissements associés des compétences en matière d'enseignement et de formation, de recherche, de valorisation, d'innovation et de transfert de technologie, de vie étudiante, de fonctions supports et d'infrastructures | Décret n° 2018-265 du 11 avril 2018, art. 1er et 2 | source 4, source 5 |
+| UT-COMPIEGNE-M7 | Mettre en commun avec l'École supérieure de chimie organique et minérale, qui lui est associée, des compétences en matière de formation et de recherche en chimie verte et procédés durables, de gestion de la propriété industrielle, d'innovation et d'entrepreneuriat, de vie étudiante et de vie de campus | Décret n° 2016-742 du 2 juin 2016, art. 1er et 3 | source 6, source 7 |
+| UT-COMPIEGNE-M8 | Assurer la formation initiale et continue tout au long de la vie | Code de l'éducation, art. L. 123-3, 1° | source 8 |
+| UT-COMPIEGNE-M9 | Assurer la recherche scientifique et technologique, la diffusion et la valorisation de ses résultats au service de la société | Code de l'éducation, art. L. 123-3, 2° | source 8 |
+| UT-COMPIEGNE-M10 | Assurer l'orientation, la promotion sociale et l'insertion professionnelle | Code de l'éducation, art. L. 123-3, 3° | source 8 |
+| UT-COMPIEGNE-M11 | Diffuser la culture humaniste, en particulier à travers le développement des sciences humaines et sociales, et la culture scientifique, technique et industrielle | Code de l'éducation, art. L. 123-3, 4° | source 8 |
+| UT-COMPIEGNE-M12 | Participer à la construction de l'Espace européen de l'enseignement supérieur et de la recherche | Code de l'éducation, art. L. 123-3, 5° | source 8 |
+| UT-COMPIEGNE-M13 | Assurer la coopération internationale | Code de l'éducation, art. L. 123-3, 6° | source 8 |
+| UT-COMPIEGNE-M14 | Contribuer aux objectifs du service public de l'enseignement supérieur, notamment la réussite des étudiants, l'élévation du niveau scientifique, culturel et professionnel, la lutte contre l'antisémitisme, le racisme et les discriminations, l'égalité entre les hommes et les femmes, l'inclusion, la sensibilisation à la transition écologique et la diffusion de la francophonie | Code de l'éducation, art. L. 123-2 | source 9 |
+| UT-COMPIEGNE-M15 | Accueillir les étudiants et concourir à leur réussite et à leur orientation, dispenser la formation initiale, participer à la formation continue et assurer la formation des formateurs | Code de l'éducation, art. L. 123-4 | source 10 |
+| UT-COMPIEGNE-M16 | Mettre à la disposition des usagers des services et des ressources pédagogiques numériques | Code de l'éducation, art. L. 123-4-1 | source 11 |
+| UT-COMPIEGNE-M17 | Inscrire les étudiants en situation de handicap ou présentant un trouble de santé invalidant et assurer leur formation en mettant en œuvre les aménagements nécessaires à leur situation | Code de l'éducation, art. L. 123-4-2 | source 12 |
+| UT-COMPIEGNE-M18 | Développer et valoriser la recherche fondamentale, la recherche appliquée et la technologie, et assurer la liaison entre les activités d'enseignement, de recherche et d'innovation | Code de l'éducation, art. L. 123-5 | source 13 |
+| UT-COMPIEGNE-M19 | Développer la culture et diffuser les connaissances et les résultats de la recherche, assurer le développement de l'activité physique et sportive, participer à la mise en valeur du patrimoine national et régional, et assurer la conservation et l'enrichissement des collections confiées à l'établissement | Code de l'éducation, art. L. 123-6 | source 14 |
+| UT-COMPIEGNE-M20 | Mission facultative : pouvoir être prestataire de services pour contribuer au développement socio-économique de son environnement, éditer et commercialiser des ouvrages et périodiques scientifiques, techniques ou de vulgarisation, et créer, rénover ou étendre des musées, des centres de documentation et des banques de données | Code de l'éducation, art. L. 123-6 | source 14 |
+| UT-COMPIEGNE-M21 | Contribuer, au sein de la communauté scientifique et culturelle internationale, au débat des idées, au progrès de la recherche et à la rencontre des cultures, et assurer l'accueil et la formation des étudiants étrangers | Code de l'éducation, art. L. 123-7 | source 15 |
+| UT-COMPIEGNE-M22 | Avoir, avec les autres établissements d'enseignement supérieur, la responsabilité de la formation initiale et continue des maîtres de l'éducation nationale et concourir à la formation des autres formateurs | Code de l'éducation, art. L. 123-8 | source 16 |
+| UT-COMPIEGNE-M23 | Assurer aux enseignants-chercheurs, aux enseignants et aux chercheurs les moyens d'exercer leur activité d'enseignement et de recherche dans les conditions d'indépendance et de sérénité nécessaires | Code de l'éducation, art. L. 123-9 | source 17 |
+| UT-COMPIEGNE-M24 | Définir sa politique de formation, d'aide à l'insertion professionnelle, de recherche et de documentation, et conclure avec l'État un contrat pluriannuel dont il est rendu compte au moins une fois tous les deux ans | Code de l'éducation, art. L. 711-1 | source 18 |
+| UT-COMPIEGNE-M25 | Mission facultative : pouvoir assurer des prestations de services à titre onéreux, exploiter des brevets et licences, commercialiser les produits de ses activités, prendre des participations et créer des filiales | Code de l'éducation, art. L. 711-1 | source 18 |
+| UT-COMPIEGNE-M26 | Délivrer, au cours de chaque cycle d'études, des diplômes nationaux ou des diplômes d'établissement, et rendre publiques des statistiques sur ses formations | Code de l'éducation, art. L. 612-1 | source 19 |
+| UT-COMPIEGNE-M27 | Mettre en place, au cours du premier cycle, des dispositifs d'accompagnement pédagogique et des parcours de formation personnalisés | Code de l'éducation, art. L. 612-3, I | source 20 |
+| UT-COMPIEGNE-M28 | Apprécier, dans le cadre de son accréditation par le ministre chargé de l'enseignement supérieur, les connaissances et les aptitudes au vu desquelles les diplômes nationaux sont délivrés | Code de l'éducation, art. L. 613-1 | source 21 |
+| UT-COMPIEGNE-M29 | Mission facultative : pouvoir organiser, sous sa responsabilité, des formations conduisant à des diplômes qui lui sont propres ou préparant à des examens ou des concours | Code de l'éducation, art. L. 613-2 | source 22 |
+| UT-COMPIEGNE-M30 | Appuyer et accompagner les étudiants dans leur recherche de stages et désigner un enseignant référent qui s'assure de leur bon déroulement | Code de l'éducation, art. L. 124-2 | source 23 |
+| UT-COMPIEGNE-M31 | Rendre disponibles sous forme numérique les enseignements qui s'y prêtent et former les étudiants à l'utilisation des outils et des ressources numériques | Code de l'éducation, art. L. 611-8 | source 24 |
+| UT-COMPIEGNE-M32 | Par une mission « égalité et diversité », promouvoir l'égalité entre les femmes et les hommes, lutter contre l'antisémitisme, le racisme, les discriminations, les violences et la haine, et faire fonctionner un dispositif de signalement | Code de l'éducation, art. L. 719-10 et L. 719-11 | source 25, source 26 |
+| UT-COMPIEGNE-M33 | Assurer une formation à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine | Code de l'éducation, art. L. 761-2 | source 27 |
+
+## Points à vérifier
+
+- **Lecture des textes** : Légifrance refuse l'accès automatique. Les articles ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000 : code de l'éducation, article R715-9 (LEGIARTI000037841819, en vigueur depuis le 22 décembre 2018), article R715-9-2 (LEGIARTI000037841823, en vigueur depuis le 22 décembre 2018), article D715-9-1 (LEGIARTI000050696372, en vigueur depuis le 1er décembre 2024), article L123-3 (LEGIARTI000027747739, en vigueur depuis le 24 juillet 2013), article L123-2 (LEGIARTI000052026398, en vigueur depuis le 2 août 2025), article L123-4 (LEGIARTI000027747743, en vigueur depuis le 24 juillet 2013), article L123-4-1 (LEGIARTI000027747749, en vigueur depuis le 24 juillet 2013), article L123-4-2 (LEGIARTI000038902229, en vigueur depuis le 2 septembre 2019), article L123-5 (LEGIARTI000027747771, en vigueur depuis le 24 juillet 2013), article L123-6 (LEGIARTI000027747777, en vigueur depuis le 24 juillet 2013), article L123-7 (LEGIARTI000027747782, en vigueur depuis le 24 juillet 2013), article L123-8 (LEGIARTI000006524420, en vigueur depuis le 22 juin 2000), article L123-9 (LEGIARTI000006524421, en vigueur depuis le 22 juin 2000), article L711-1 (LEGIARTI000042813221, en vigueur depuis le 27 décembre 2020), article L612-1 (LEGIARTI000044605380, en vigueur depuis le 27 décembre 2023), article L612-3 (LEGIARTI000053152525, en vigueur depuis le 24 décembre 2025), article L613-1 (LEGIARTI000046774857, en vigueur depuis le 23 décembre 2022), article L613-2 (LEGIARTI000027747939, en vigueur depuis le 24 juillet 2013), article L124-2 (LEGIARTI000029233451, en vigueur depuis le 12 juillet 2014), article L611-8 (LEGIARTI000049571497, en vigueur depuis le 23 mai 2024), article L719-10 (LEGIARTI000052026417, en vigueur depuis le 2 août 2025), article L719-11 (LEGIARTI000052026413, en vigueur depuis le 2 août 2025), article L761-2 (LEGIARTI000052020970, en vigueur depuis le 2 août 2025) ; décret n° 2018-265 du 11 avril 2018 portant association d'établissements à l'université Sorbonne Université, article 1 (LEGIARTI000042207907, en vigueur depuis le 3 août 2020), article 2 (LEGIARTI000042207905, en vigueur depuis le 3 août 2020) ; décret n° 2016-742 du 2 juin 2016 portant association d'établissements du site picard, article 1 (LEGIARTI000044251607, en vigueur depuis le 28 octobre 2021), article 3 (LEGIARTI000032632128, en vigueur depuis le 6 juin 2016). Les adresses de la liste `sources` sont formées avec ces identifiants. Les Journaux officiels parus du 9 novembre au 30 décembre 2026 ont aussi été consultés par recherche du nom de l'entité.
+- **Statut** : l'article D. 715-9-1 du code de l'éducation (source 3) la cite parmi les universités de technologie. L'article R. 715-9 (source 1) leur applique le statut d'école extérieure aux universités. Les missions que le code donne à « chaque université » (observatoire de l'insertion professionnelle, service universitaire de santé étudiante, par exemple) ne sont donc pas reprises.
+- **Recoupement** : l'article R. 715-9-2 (source 2) résume des missions que les articles L. 123-2 à L. 123-9 détaillent ; les lignes se recoupent en partie.
+- **Missions communes** : les articles L. 123-2 à L. 123-7 du code de l'éducation confient ces missions au « service public de l'enseignement supérieur » dans son ensemble, sans nommer l'établissement. Elles lui sont rattachées parce que l'article L. 711-1 (source 18) définit les établissements publics à caractère scientifique, culturel et professionnel comme des établissements qui exercent « les missions qui leur sont conférées par la loi ». Ces lignes valent donc pour tous les établissements de ce statut.
+- **Recoupements** : les articles L. 123-2 et L. 123-4 à L. 123-8 précisent la liste des six missions de l'article L. 123-3 ; leurs lignes la recoupent en partie. De ces articles longs, seuls les éléments principaux sont repris.
+- **Associations** : les deux décrets renvoient à des conventions d'association, qui n'ont pas été lues. L'état actuel de ces mises en commun n'a pas été vérifié.
+- **Texte fondateur** : l'établissement a été créé par le décret n° 72-893 du 2 octobre 1972, qui n'a pas été lu pour cette fiche. Ses missions sont aujourd'hui fixées par le code de l'éducation.
+- **Non repris** : le contrat pluriannuel avec l'État, qui n'a pas été lu ; les élections, l'organisation des conseils et les modalités d'admission (code de l'éducation, art. R. 715-9-3 à R. 715-9-5).
